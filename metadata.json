@@ -1,0 +1,6 @@
+{
+  "name": "Cotizador y Simulador de Tarifas - Formación Empresarial",
+  "description": "Herramienta corporativa en tiempo real para calcular costos operativos, tarifas por categoría de subsidio (TA, TB, TC, TD), simulaciones mixtas y resúmenes comerciales de formación empresarial en COP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
